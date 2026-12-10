@@ -1,0 +1,12 @@
+{
+  "slug": "toledo-audit",
+  "nodeId": "toledo-audit",
+  "title": "Toledo spending audit",
+  "shortLabel": "Toledo audit",
+  "question": "Where does Toledo's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-toledo-audit",
+  "benchmarkToolsSha": null
+}
